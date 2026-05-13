@@ -1,0 +1,16 @@
+.smartphone-image img{
+    height: 250px;
+}
+
+.new-color {
+    background-color: lightcoral;
+}
+
+.link-style {
+    text-decoration: none ;
+    color: aqua;
+}
+
+.hidden-element{
+    display: none;
+}
